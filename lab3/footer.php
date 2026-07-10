@@ -1,0 +1,7 @@
+<footer>
+    <hr>
+    <p>&copy; 2026 My Website</p>
+</footer>
+
+</body>
+</html>
