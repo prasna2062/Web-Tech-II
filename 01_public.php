@@ -31,6 +31,8 @@
   echo"=====================================================\n";
   echo "Test 1:Unrestricted Read,Write and Method Call\n";
   echo"=====================================================\n";
+  //php
+  
   $std = new student("Ram Shrestha");
   //1.Reading public property directly from global scope
   echo"1. Reading property directly -> name:".$std->name."\n";
